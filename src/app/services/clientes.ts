@@ -9,7 +9,7 @@ export class Clientes {
   // CAMBIO AQUÍ: Cuando Render te dé tu URL (ej. https://tu-api.onrender.com), 
   // borra el localhost y pega tu nueva URL.
   // IMPORTANTE: No pongas una "/" al final.
-  API = 'https://replicacionbd.onrender.com';
+  API = 'http://159.89.54.42:3000';
 
   constructor(private http: HttpClient) { }
 
